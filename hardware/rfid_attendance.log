@@ -1,0 +1,114 @@
+2026-05-10 13:17:32,997 - ERROR - Failed to connect to Arduino: could not open port 'COM8': PermissionError(13, 'Access is denied.', None, 5)
+2026-05-10 13:17:32,998 - INFO - Available ports:
+2026-05-10 13:17:33,013 - INFO -   COM8 - Arduino Uno (COM8)
+2026-05-10 13:17:49,936 - ERROR - Failed to connect to Arduino: could not open port 'COM8': PermissionError(13, 'Access is denied.', None, 5)
+2026-05-10 13:17:49,937 - INFO - Available ports:
+2026-05-10 13:17:49,944 - INFO -   COM8 - Arduino Uno (COM8)
+2026-05-10 13:19:08,939 - INFO - Connected to Arduino on COM8
+2026-05-10 13:19:10,940 - INFO - RFID Attendance Bridge started
+2026-05-10 13:19:10,943 - INFO - Waiting for RFID cards...
+2026-05-10 13:19:12,975 - INFO - Processing RFID UID: 3110AB7B
+2026-05-10 13:19:13,019 - ERROR - Failed to connect to PHP API: Expecting value: line 1 column 1 (char 0)
+2026-05-10 13:19:26,997 - INFO - Processing RFID UID: C195F803
+2026-05-10 13:19:27,003 - ERROR - Failed to connect to PHP API: Expecting value: line 1 column 1 (char 0)
+2026-05-10 13:21:14,155 - INFO - Stopping RFID Bridge...
+2026-05-10 13:21:14,156 - INFO - Serial connection closed
+2026-05-10 13:21:25,351 - INFO - Connected to Arduino on COM8
+2026-05-10 13:21:27,352 - INFO - RFID Attendance Bridge started
+2026-05-10 13:21:27,353 - INFO - Waiting for RFID cards...
+2026-05-10 13:21:30,673 - INFO - Processing RFID UID: 3110AB7B
+2026-05-10 13:21:30,683 - ERROR - Failed to connect to PHP API: Expecting value: line 1 column 1 (char 0)
+2026-05-10 13:21:30,684 - ERROR - FAILED: Connection error
+2026-05-10 13:21:34,997 - INFO - Processing RFID UID: C195F803
+2026-05-10 13:21:35,003 - ERROR - Failed to connect to PHP API: Expecting value: line 1 column 1 (char 0)
+2026-05-10 13:21:35,004 - ERROR - FAILED: Connection error
+2026-05-10 13:25:59,442 - INFO - Stopping RFID Bridge...
+2026-05-10 13:25:59,443 - INFO - Serial connection closed
+2026-05-10 13:26:02,982 - INFO - Connected to Arduino on COM8
+2026-05-10 13:26:04,983 - INFO - RFID Attendance Bridge started
+2026-05-10 13:26:04,983 - INFO - Waiting for RFID cards...
+2026-05-10 13:26:06,094 - INFO - Processing RFID UID: 3110AB7B
+2026-05-10 13:26:06,107 - ERROR - Failed to connect to PHP API: Expecting value: line 1 column 1 (char 0)
+2026-05-10 13:26:06,108 - ERROR - FAILED: Connection error
+2026-05-10 13:26:11,324 - INFO - Processing RFID UID: C195F803
+2026-05-10 13:26:11,330 - ERROR - Failed to connect to PHP API: Expecting value: line 1 column 1 (char 0)
+2026-05-10 13:26:11,331 - ERROR - FAILED: Connection error
+2026-05-10 13:31:22,845 - INFO - Connected to Arduino on COM8
+2026-05-10 13:31:24,846 - INFO - RFID Attendance Bridge started
+2026-05-10 13:31:24,847 - INFO - Waiting for RFID cards...
+2026-05-10 13:31:26,356 - INFO - Processing RFID UID: C195F803
+2026-05-10 13:31:26,366 - ERROR - Failed to connect to PHP API: Expecting value: line 1 column 1 (char 0)
+2026-05-10 13:31:26,367 - ERROR - FAILED: Connection error
+2026-05-10 13:31:29,975 - INFO - Processing RFID UID: 3110AB7B
+2026-05-10 13:31:29,980 - ERROR - Failed to connect to PHP API: Expecting value: line 1 column 1 (char 0)
+2026-05-10 13:31:29,981 - ERROR - FAILED: Connection error
+2026-05-10 13:53:16,984 - INFO - Stopping RFID Bridge...
+2026-05-10 13:53:16,990 - INFO - Serial connection closed
+2026-05-10 13:53:30,525 - INFO - Connected to Arduino on COM8
+2026-05-10 13:53:32,526 - INFO - RFID Attendance Bridge started
+2026-05-10 13:53:32,527 - INFO - Waiting for RFID cards...
+2026-05-10 13:53:34,254 - INFO - Processing RFID UID: 3110AB7B
+2026-05-10 13:53:34,284 - ERROR - Failed to connect to PHP API: Expecting value: line 1 column 1 (char 0)
+2026-05-10 13:53:34,284 - ERROR - FAILED: Connection error
+2026-05-10 13:55:54,755 - INFO - Connected to Arduino on COM8
+2026-05-10 13:55:56,756 - INFO - RFID Attendance Bridge started
+2026-05-10 13:55:56,757 - INFO - Waiting for RFID cards...
+2026-05-10 13:55:57,763 - INFO - Processing RFID UID: 3110AB7B
+2026-05-10 13:55:57,774 - ERROR - Failed to connect to PHP API: Expecting value: line 1 column 1 (char 0)
+2026-05-10 13:55:57,776 - ERROR - FAILED: Connection error
+2026-05-10 13:56:01,185 - INFO - Processing RFID UID: C195F803
+2026-05-10 13:56:01,190 - ERROR - Failed to connect to PHP API: Expecting value: line 1 column 1 (char 0)
+2026-05-10 13:56:01,190 - ERROR - FAILED: Connection error
+2026-05-10 13:58:00,558 - INFO - Stopping RFID Bridge...
+2026-05-10 13:58:00,559 - INFO - Serial connection closed
+2026-05-10 14:04:26,118 - INFO - Connected to Arduino on COM8
+2026-05-10 14:04:28,119 - INFO - RFID Attendance Bridge started
+2026-05-10 14:04:28,119 - INFO - Waiting for RFID cards...
+2026-05-10 14:04:29,628 - INFO - Processing RFID UID: 3110AB7B
+2026-05-10 14:04:29,640 - ERROR - Failed to connect to PHP API: Expecting value: line 1 column 1 (char 0)
+2026-05-10 14:04:29,641 - ERROR - FAILED: Connection error
+2026-05-10 14:04:35,361 - INFO - Processing RFID UID: C195F803
+2026-05-10 14:04:35,385 - INFO - SUCCESS: Attendance recorded successfully: Jay Barbacena (late)
+2026-05-10 14:04:39,305 - INFO - Processing RFID UID: 3110AB7B
+2026-05-10 14:04:39,312 - ERROR - Failed to connect to PHP API: Expecting value: line 1 column 1 (char 0)
+2026-05-10 14:04:39,313 - ERROR - FAILED: Connection error
+2026-05-10 14:05:55,109 - INFO - Stopping RFID Bridge...
+2026-05-10 14:05:55,110 - INFO - Serial connection closed
+2026-05-10 14:24:23,148 - INFO - Connected to Arduino on COM8
+2026-05-10 14:24:25,151 - INFO - RFID Attendance Bridge started
+2026-05-10 14:24:25,152 - INFO - Waiting for RFID cards...
+2026-05-10 14:25:37,959 - INFO - Connected to Arduino on COM8
+2026-05-10 14:25:39,960 - INFO - RFID Attendance Bridge started
+2026-05-10 14:25:39,961 - INFO - Waiting for RFID cards...
+2026-05-10 14:25:41,269 - INFO - Processing RFID UID: 3110AB7B
+2026-05-10 14:25:41,289 - ERROR - FAILED: Attendance already recorded for today
+2026-05-10 14:25:44,898 - INFO - Processing RFID UID: C195F803
+2026-05-10 14:25:44,906 - ERROR - FAILED: Attendance already recorded for today
+2026-05-10 14:25:49,328 - INFO - Processing RFID UID: C195F803
+2026-05-10 14:25:49,334 - ERROR - FAILED: Attendance already recorded for today
+2026-05-10 14:25:54,551 - INFO - Processing RFID UID: 3110AB7B
+2026-05-10 14:25:54,557 - ERROR - FAILED: Attendance already recorded for today
+2026-05-10 14:26:38,803 - INFO - Processing RFID UID: C195F803
+2026-05-10 14:26:38,828 - INFO - SUCCESS: Attendance recorded successfully: Jay Barbacena (late)
+2026-05-10 14:26:41,633 - INFO - Processing RFID UID: 3110AB7B
+2026-05-10 14:26:41,645 - INFO - SUCCESS: Attendance recorded successfully: Darel Deez (late)
+2026-05-10 14:27:55,269 - INFO - Processing RFID UID: 3110AB7B
+2026-05-10 14:27:55,277 - ERROR - FAILED: Attendance already recorded for today
+2026-05-10 14:27:57,380 - INFO - Processing RFID UID: C195F803
+2026-05-10 14:27:57,390 - ERROR - FAILED: Attendance already recorded for today
+2026-05-10 14:37:13,866 - INFO - Processing RFID UID: C195F803
+2026-05-10 14:37:13,899 - ERROR - FAILED: Attendance already recorded for today
+2026-05-10 14:44:00,075 - INFO - Processing RFID UID: C195F803
+2026-05-10 14:44:00,083 - ERROR - FAILED: Attendance already recorded for today
+2026-05-10 14:44:03,592 - INFO - Processing RFID UID: 3110AB7B
+2026-05-10 14:44:03,600 - ERROR - FAILED: Attendance already recorded for today
+2026-05-10 15:46:51,325 - INFO - Processing RFID UID: C195F803
+2026-05-10 15:46:51,487 - ERROR - FAILED: Attendance already recorded for today
+2026-05-10 15:46:54,293 - INFO - Processing RFID UID: C195F803
+2026-05-10 15:46:54,304 - ERROR - FAILED: Attendance already recorded for today
+2026-05-10 15:47:00,464 - INFO - Processing RFID UID: C195F803
+2026-05-10 15:47:00,567 - ERROR - FAILED: Attendance already recorded for today
+2026-05-10 15:47:07,280 - INFO - Processing RFID UID: C195F803
+2026-05-10 15:47:07,288 - ERROR - FAILED: Attendance already recorded for today
+2026-05-10 15:47:11,218 - INFO - Processing RFID UID: 3110AB7B
+2026-05-10 15:47:11,224 - ERROR - FAILED: Attendance already recorded for today

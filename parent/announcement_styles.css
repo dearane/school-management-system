@@ -1,0 +1,207 @@
+/* Announcement Card Styles */
+.announcement-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 4px solid #007bff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.announcement-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.announcement-card.general {
+    border-left-color: #007bff;
+}
+
+.announcement-card.meeting {
+    border-left-color: #28a745;
+}
+
+.announcement-card.holiday {
+    border-left-color: #ffc107;
+}
+
+.announcement-card.event {
+    border-left-color: #17a2b8;
+}
+
+.announcement-card.urgent {
+    border-left-color: #dc3545;
+}
+
+.announcement-card.academic {
+    border-left-color: #6f42c1;
+}
+
+.announcement-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.announcement-title {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 1.3em;
+    font-weight: 600;
+}
+
+.announcement-date {
+    color: #6c757d;
+    font-size: 0.9em;
+    white-space: nowrap;
+}
+
+.announcement-content {
+    margin-bottom: 15px;
+}
+
+.announcement-type {
+    display: inline-block;
+    background: #e9ecef;
+    color: #495057;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.8em;
+    font-weight: 500;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+}
+
+.announcement-message {
+    color: #495057;
+    line-height: 1.6;
+    margin: 10px 0 0 0;
+}
+
+.announcement-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+    border-top: 1px solid #e9ecef;
+}
+
+.announcement-footer small {
+    color: #6c757d;
+}
+
+.announcement-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.announcement-actions .action-btn {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    color: #495057;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85em;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.announcement-actions .action-btn:hover {
+    background: #e9ecef;
+    transform: translateY(-1px);
+}
+
+.announcement-actions .edit-btn {
+    background: #e3f2fd;
+    border-color: #2196f3;
+    color: #2196f3;
+}
+
+.announcement-actions .edit-btn:hover {
+    background: #2196f3;
+    color: white;
+}
+
+.announcement-actions .delete-btn {
+    background: #ffebee;
+    border-color: #f44336;
+    color: #f44336;
+}
+
+.announcement-actions .delete-btn:hover {
+    background: #f44336;
+    color: white;
+}
+
+/* No Announcements State */
+.no-announcements {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.empty-state {
+    color: #6c757d;
+}
+
+.empty-state i {
+    margin-bottom: 20px;
+}
+
+.empty-state h3 {
+    margin: 0 0 10px 0;
+    color: #495057;
+}
+
+.empty-state p {
+    margin: 0;
+    font-size: 1.1em;
+}
+
+/* Modal Styles */
+.modal-header h3 {
+    margin: 0;
+    color: #2c3e50;
+}
+
+.submit-btn {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.2s ease;
+}
+
+.submit-btn:hover {
+    background: #0056b3;
+}
+
+/* Message animations */
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideOut {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+}
